@@ -9,12 +9,14 @@ body{
 }
 
 header{
-    margin: 0; padding: 20px 350px;
+    margin: 0; 
+    padding: 10px 250px;
     background-color: #1F2937;
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size: 24px;
     display: flex;
     justify-content: space-between; align-items: center;
+
 }
 
 a{
@@ -31,20 +33,20 @@ li{
     list-style-type: none;
 }
 
-h3{
-    font-size: 40px;
-    color: turquoise;
-}
+
 
 .top-container{
     background-color: #1F2937;
-    margin: 0; padding: 200px 350px;
+    margin: 0; 
+    border: 0;
+    padding: 90px 250px;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
     height: 400px;
     width: auto;
+    
 }
 
 h1{
@@ -55,7 +57,7 @@ h1{
    
 }
 
-.main{
+.main-text{
     font-size: 18px;
     margin: 0;
     padding: 16px 0;
@@ -63,12 +65,12 @@ h1{
     
 }
 .left-content{
-    width: 400px; height: 400px;
+    width: 700px; height: 300px;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
     align-items: flex-start;
-    
+    justify-content: flex-start;
+
 } 
 
 .btn1{
@@ -83,91 +85,141 @@ h1{
 }
 
 .right-content{
-    width: 400px; height: 400px;
+    width: 800px; height: 350px;
     background-color: #E5E7EB;
     margin-top: 20px;
-    flex:1;
-    border-radius: 20px; 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
 
 .mid-container{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 120px;
-    padding: 200px 350px;
-    padding-top: 0;
+    gap: 60px;
+    padding-top: 30px;
+    padding-bottom: 200px;
+
 }
 
 h2{
     text-align: center;
     font-size: 36px;
     color: black;
+    padding: 50px;
 }
 
 
 .info{
-    max-width: 200px;
+    max-width: 300px;
 }
 
-.quote{
-    background-color: #E5E7EB;
-    font-size: 36px;
-    color:#1F2937;
-    font-weight: 300;
-    font-style: italic;
-    padding: 200px 100px;
+.text{
+    font-size: 16px;
+    color: #1F2937;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.quote-container {
+  background-color: #e5e7eb;
+  padding: 150px 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.quote {
+  max-width: 800px;
+}
+
+.quote-text {
+  color: black;
+  font-size: 36px;
+  font-weight: 300;
+  line-height: 1.5;
+  padding: 0;
+  margin: 0 auto;
+}
+
+.quote-credit {
+  color: black;
+  font-size: 30px;
+  font-weight: 700;
+  padding: 0;
+  margin: 12px 24px 0px 0px;
+  text-align: end
+}
+
+.bottom-container {
+    background-color: white;
+    margin: 0;
+    padding: 100px 350px;
+
+}
+
+.bottom-card{
+    background-color:blue;
+    padding: 50px 80px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bottom-text-content h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+
+}
+
+.bottom-text-content p {
+  max-width: 400px;
+  font-size: 20px;
+  font-weight: 400;
+  color: white;
+  margin: 12px 0 0 0;
+}
+
+.bottom-button{
+  padding: 0 60px;
+}
+
+.bottom-button button {
+  padding: 8px 48px;
+  border: 3px solid white;
+  box-shadow: 3px 3px 2px blue;
 }
 
 footer{
-    color: white;
+    color: black;
     text-align: center;
-    padding: 80px 0;
+    padding: 40px 0;
     font-size: 14px;
 
 }
 
-.bottom-container{
-    
-    margin: 0 350px;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    background-color: tomato;
-    gap:50px;
-    padding: 50px;
-    
+button {
+  font-size: 16px;
+  font-weight: 700;
+  color: white;
+  background-color: blue;
+  padding: 6px 32px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 3px 3px 2px #2d65c0;
+  cursor: pointer;
 }
 
-.btn2{
-    background-color: #3B82F6;
-    color: white;
-    border: none;
-    padding: 10px 30px;
-    font-size: 16px;
-    cursor: pointer;
-    border-radius: 5px;
-    
-}
 
-.left-footer-links{
-    display: flex;
-    flex-direction: column;    
-    align-items: flex-start;
-    justify-content: flex-start;
-   
-}
-
-h3{
-    margin: 0; padding: 0;
-    font-size: 35px;
-}
-
-.right-footer-links{
-    display:flex;
-    gap: 400px;
-}
-
-img{
-    width:300px; height: auto;
+.info-image{
+    width:300px; height: 300px;
+    border-radius: 15px;
+    border: 3px solid #000000;
 }
